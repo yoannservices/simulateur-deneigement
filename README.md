@@ -1,8 +1,8 @@
 # Simulateur de déneigement
 
-Version : 1.0.0 (2026-12-25)
+Version : 1.0.1 (2026-12-25)
 
-Lancer : depuis `public/web/`, `npx --yes http-server . -p 5180 -c-1 -o`, puis http://localhost:5180/loisirs/simulateur-deneigement/ (configuration `site` de `public/web/.claude/launch.json`).
+Lancer : depuis `public/web/`, `python -m http.server 8000`, puis http://localhost:8000/loisirs/simulateur-deneigement/ (ou entrée `site` de `public/web/.claude/launch.json`, port 5180).
 
 (ancien nom : Déneigeur ; clés de sauvegarde inchangées)
 Déneige un quartier de montagne la nuit : pelle, fraise à neige et quad.
